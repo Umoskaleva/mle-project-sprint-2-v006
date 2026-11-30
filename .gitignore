@@ -180,5 +180,9 @@ basic_auth.db
 lesson_7_ex11_automated_feature_generation.py
 lesson_7_ex11_3.py
 _info.py
+catboost_info/
+compare_assets/
+fs_assets/
+mlflow_local
 
 
